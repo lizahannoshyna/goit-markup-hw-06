@@ -32,8 +32,8 @@
 
 .modal-menu__btn-close {
   position: absolute;
-  top: 32px;
-  right: 32px;
+  top: 24px;
+  right: 24px;
   width: 24px;
   height: 24px;
   display: flex;
@@ -78,7 +78,7 @@
   color: #2e2f42;
   font-size: 36px;
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1.11;
   letter-spacing: 0.02em;
   transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -97,8 +97,7 @@
   padding: 0;
 }
 
-.mobile-menu__address-link,
-.mobile-mune__address-link {
+.mobile-menu__address-link {
   display: inline-block;
   text-decoration: none;
   color: #434455;
@@ -109,17 +108,12 @@
   transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.mobile-menu__address-item:first-child .mobile-menu__address-link,
-.mobile-menu__address-item:first-child .mobile-mune__address-link {
+.mobile-menu__address-item:first-child .mobile-menu__address-link {
   color: #4d5ae5;
-  font-size: 24px;
-  line-height: 1.33;
 }
 
 .mobile-menu__address-link:hover,
-.mobile-menu__address-link:focus,
-.mobile-mune__address-link:hover,
-.mobile-mune__address-link:focus {
+.mobile-menu__address-link:focus {
   color: #404bbf;
 }
 

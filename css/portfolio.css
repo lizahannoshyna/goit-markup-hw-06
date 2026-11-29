@@ -109,7 +109,7 @@
 @media screen and (min-width: 1158px) {
   .portfolio-list {
     max-width: 1128px;
-    gap: 72px 24px;
+    gap: 48px 24px;
   }
 
   .portfolio-item {
