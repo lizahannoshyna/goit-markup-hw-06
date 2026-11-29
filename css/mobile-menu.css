@@ -88,6 +88,10 @@
   color: #404bbf;
 }
 
+.mobile-menu__address {
+  font-style: normal;
+}
+
 .mobile-menu__address-list {
   display: flex;
   flex-direction: column;
