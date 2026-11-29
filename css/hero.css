@@ -1,11 +1,20 @@
 .hero {
-  background-image: linear-gradient(180deg, rgba(46, 47, 66, 0.7) 0%, rgba(46, 47, 66, 0.7) 100%), url(../images/hero-bg.jpg);
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(46, 47, 66, 0.7) 0%,
+      rgba(46, 47, 66, 0.7) 100%
+    ),
+    image-set(
+      url('../images/hero-mobile.jpg') 1x,
+      url('../images/hero-mobile@2x.jpg') 2x
+    );
   background-color: #2e2f42;
-  padding: 188px 0px;
+  padding: 72px 52px;
   background-position: center;
-  background-size:cover;
+  background-size: cover;
   background-repeat: no-repeat;
-  max-width: 1440px;
+  max-width: 320px;
   margin-left: auto;
   margin-right: auto;
 }
@@ -14,18 +23,18 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 48px;
+  gap: 72px;
 }
 
 .hero-header {
-  font-size: 56px;
+  font-size: 36px;
   font-weight: 700;
-  line-height: 1.07;
+  line-height: 1.1;
   letter-spacing: 0.02em;
   color: #ffffff;
 
   text-align: center;
-  width: 496px;
+  width: 216px;
   margin: 0px;
 }
 
@@ -38,6 +47,8 @@
   background-color: #4d5ae5;
   cursor: pointer;
   padding: 16px 32px;
+  min-width: 169px;
+  white-space: nowrap;
   border: none;
   border-radius: 4px;
   box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.15);
@@ -47,4 +58,65 @@
 .hero-btn:hover,
 .hero-btn:focus {
   background-color: #404bbf;
+}
+
+@media screen and (min-width: 768px) {
+  .hero {
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(46, 47, 66, 0.7) 0%,
+        rgba(46, 47, 66, 0.7) 100%
+      ),
+      image-set(
+        url('../images/hero-tablet.jpg') 1x,
+        url('../images/hero-mobile@2x.jpg') 2x
+      );
+    padding: 112px 136px;
+    max-width: 768px;
+  }
+
+  .hero-wrap {
+    gap: 36px;
+  }
+
+  .hero-header {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.07;
+    letter-spacing: 0.02em;
+    width: 496px;
+  }
+
+  .hero-btn {
+    width: auto;
+    min-width: 169px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .hero {
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(46, 47, 66, 0.7) 0%,
+        rgba(46, 47, 66, 0.7) 100%
+      ),
+      image-set(
+        url('../images/hero-desktop.jpg') 1x,
+        url('../images/hero-desktop@2x.jpg') 2x
+      );
+    padding: 188px 0px;
+    max-width: 1440px;
+  }
+  .hero-wrap {
+    gap: 48px;
+  }
+  .hero-header {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.07;
+    letter-spacing: 0.02em;
+    width: 496px;
+  }
 }
